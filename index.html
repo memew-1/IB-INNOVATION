@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Info</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>LexGlobe's Country Information</h1>
+    </header>
+
+    <div id="map"></div>
+
+    <!-- Legend -->
+<div id="legend">
+    <h3>Legal System Legend</h3>
+    <div><span class="legend-color common"></span> Common Law</div>
+    <div><span class="legend-color civil"></span> Civil Law</div>
+    <div><span class="legend-color religious"></span> Religious Law</div>
+    <div><span class="legend-color hybrid"></span> Bureaucratic/Hybrid</div>
+</div>
+
+
+    <!-- Modal -->
+    <div id="country-info">
+        <div class="modal-content">
+            <div class="close-btn" onclick="closeInfo()">×</div>
+            <img id="country-flag" src="" alt="Country Flag">
+            <h2 id="country-name"></h2>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('features')">Key Features</button>
+                <button class="tab-btn" onclick="openTab('impact')">Business Impact</button>
+                <button class="tab-btn" onclick="openTab('entry')">Entry Mode</button>
+            </div>
+
+            <div id="features" class="tab-content"></div>
+            <div id="impact" class="tab-content"></div>
+            <div id="entry" class="tab-content"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Country Info Website</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
